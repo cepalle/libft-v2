@@ -1,0 +1,26 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+C:/Users/Cyrille/IDE/libft/ft_memalloc.c
+stdlib.h
+-
+
+C:/Users/Cyrille/IDE/libft/ft_memdel.c.c
+stdlib.h
+-
+
+C:/Users/Cyrille/IDE/libft/ft_strnew.c.c
+stdlib.h
+-
+libft.h
+C:/Users/Cyrille/IDE/libft/libft.h
+
+C:/Users/Cyrille/IDE/libft/libft.h
+string.h
+-
+
