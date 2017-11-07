@@ -6,14 +6,14 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:11:22 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/07 20:39:20 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/07 22:07:30 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
 
-void	ft_itoa_aux(int n, char *dest)
+static void	ft_itoa_aux(int n, char *dest)
 {
 	while (n)
 	{
@@ -23,7 +23,7 @@ void	ft_itoa_aux(int n, char *dest)
 	}
 }
 
-char	*ft_itoa(int n)
+char		*ft_itoa(int n)
 {
 	char	*to_do;
 	size_t	i;
