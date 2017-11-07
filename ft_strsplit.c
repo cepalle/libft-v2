@@ -1,68 +1,80 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strsplit.c                                      :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2017/11/07 19:13:15 by cepalle           #+#    #+#             */
+/*   Updated: 2017/11/07 19:38:13 by cepalle          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 #include <stdlib.h>
 
-static size_t len_tabsplit(char const *s, char c)
+static size_t	len_tabsplit(char const *s, char c)
 {
-    size_t i;
+	size_t	i;
 
-    i = 0;
-    while (*s)
-    {
-        while (*s == c)
-            s++;
-        if (!*s)
-            break;
-        i++;
-        while (*s && *s != c)
-            s++;
-    }
-    return i;
+	i = 0;
+	while (*s)
+	{
+		while (*s == c)
+			s++;
+		if (!*s)
+			break ;
+		i++;
+		while (*s && *s != c)
+			s++;
+	}
+	return (i);
 }
 
-static size_t strlen_c(char const *s, char c)
+static size_t	strlen_c(char const *s, char c)
 {
-    size_t i;
+	size_t	i;
 
-    i = 0;
-    while (s[i] && s[i] != c)
-        i++;
-    return i;
+	i = 0;
+	while (s[i] && s[i] != c)
+		i++;
+	return (i);
 }
 
-static size_t strcpy_c(char *dest, char const *src, char c)
+static size_t	strcpy_c(char *dest, char const *src, char c)
 {
-    size_t j;
+	size_t	j;
 
-    j = 0;
-    while (src[j] && src[j] != c)
-    {
-        dest[j] = src[j];
-        j++;
-    }
-    dest[j] = '\n';
-    return j;
+	j = 0;
+	while (src[j] && src[j] != c)
+	{
+		dest[j] = src[j];
+		j++;
+	}
+	dest[j] = '\n';
+	return (j);
 }
 
-char    **ft_strsplit(char const *s, char c)
+char			**ft_strsplit(char const *s, char c)
 {
-    char **tab;
-    size_t len_tab;
-    size_t i;
+	char	**tab;
+	size_t	len_tab;
+	size_t	i;
 
-    len_tab = len_tabsplit(s, c);
-    tab = malloc(sizeof(char *) * (len_tab + 1));
-    tab[len_tab] = NULL;
-    i = 0;
-    while (*s)
-    {
-        while (*s == c)
-            s++;
-        if (*s)
-        {
-            tab[i] = malloc(sizeof(char) * (strlen_c(s, c) + 1));
-            s += strcpy_c(tab[i], s, c);
-        }
-        i++;
-    }
-    return tab;
+	len_tab = len_tabsplit(s, c);
+	tab = malloc(sizeof(char *) * (len_tab + 1));
+	tab[len_tab] = NULL;
+	i = 0;
+	while (*s)
+	{
+		while (*s == c)
+			s++;
+		if (*s)
+		{
+			tab[i] = malloc(sizeof(char) * (strlen_c(s, c) + 1));
+			s += strcpy_c(tab[i], s, c);
+		}
+		i++;
+	}
+	return (tab);
 }

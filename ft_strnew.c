@@ -1,6 +1,18 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strnew.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2017/11/07 19:13:11 by cepalle           #+#    #+#             */
+/*   Updated: 2017/11/07 19:34:33 by cepalle          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
-char    *ft_strnew(size_t size)
+char	*ft_strnew(size_t size)
 {
-    return (char *)ft_memalloc(size + 1);
+	return ((char *)ft_memalloc(size + 1));
 }

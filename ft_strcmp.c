@@ -1,9 +1,21 @@
-int     ft_strcmp(const char *s1, const char *s2)
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strcmp.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2017/11/07 19:11:56 by cepalle           #+#    #+#             */
+/*   Updated: 2017/11/07 19:33:04 by cepalle          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+int		ft_strcmp(const char *s1, const char *s2)
 {
-    while (*s1 && *s1==*s2)
-    {
-        s1++;
-        s2++;
-    }
-    return (unsigned)(*s1) - (unsigned)(*s2);
+	while (*s1 && *s1 == *s2)
+	{
+		s1++;
+		s2++;
+	}
+	return ((unsigned)(*s1) - (unsigned)(*s2));
 }
