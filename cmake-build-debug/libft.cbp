@@ -85,10 +85,10 @@
 		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_memalloc.c">
 			<Option target="libft"/>
 		</Unit>
-		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_memdel.c.c">
+		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_memdel.c">
 			<Option target="libft"/>
 		</Unit>
-		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strclr.c.c">
+		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strclr.c">
 			<Option target="libft"/>
 		</Unit>
 		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strcmp.c">
@@ -100,10 +100,10 @@
 		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strequ.c">
 			<Option target="libft"/>
 		</Unit>
-		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_striter.c.c">
+		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_striter.c">
 			<Option target="libft"/>
 		</Unit>
-		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_striteri .c.c">
+		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_striteri .c">
 			<Option target="libft"/>
 		</Unit>
 		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strjoin.c">
@@ -112,7 +112,7 @@
 		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strlen.c">
 			<Option target="libft"/>
 		</Unit>
-		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strmap.c.c">
+		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strmap.c">
 			<Option target="libft"/>
 		</Unit>
 		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strmapi.c">
@@ -127,7 +127,10 @@
 		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strnequ.c">
 			<Option target="libft"/>
 		</Unit>
-		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strnew.c.c">
+		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strnew.c">
+			<Option target="libft"/>
+		</Unit>
+		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strsplit.c">
 			<Option target="libft"/>
 		</Unit>
 		<Unit filename="C:/Users/Cyrille/IDE/libft/ft_strsub.c">

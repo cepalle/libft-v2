@@ -80,148 +80,148 @@ CMakeFiles/libft.dir/ft_memalloc.c.obj.provides: CMakeFiles/libft.dir/ft_memallo
 CMakeFiles/libft.dir/ft_memalloc.c.obj.provides.build: CMakeFiles/libft.dir/ft_memalloc.c.obj
 
 
-CMakeFiles/libft.dir/ft_memdel.c.c.obj: CMakeFiles/libft.dir/flags.make
-CMakeFiles/libft.dir/ft_memdel.c.c.obj: ../ft_memdel.c.c
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/libft.dir/ft_memdel.c.c.obj"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_memdel.c.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_memdel.c.c
+CMakeFiles/libft.dir/ft_memdel.c.obj: CMakeFiles/libft.dir/flags.make
+CMakeFiles/libft.dir/ft_memdel.c.obj: ../ft_memdel.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/libft.dir/ft_memdel.c.obj"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_memdel.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_memdel.c
 
-CMakeFiles/libft.dir/ft_memdel.c.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_memdel.c.c.i"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_memdel.c.c > CMakeFiles\libft.dir\ft_memdel.c.c.i
+CMakeFiles/libft.dir/ft_memdel.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_memdel.c.i"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_memdel.c > CMakeFiles\libft.dir\ft_memdel.c.i
 
-CMakeFiles/libft.dir/ft_memdel.c.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_memdel.c.c.s"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_memdel.c.c -o CMakeFiles\libft.dir\ft_memdel.c.c.s
+CMakeFiles/libft.dir/ft_memdel.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_memdel.c.s"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_memdel.c -o CMakeFiles\libft.dir\ft_memdel.c.s
 
-CMakeFiles/libft.dir/ft_memdel.c.c.obj.requires:
+CMakeFiles/libft.dir/ft_memdel.c.obj.requires:
 
-.PHONY : CMakeFiles/libft.dir/ft_memdel.c.c.obj.requires
+.PHONY : CMakeFiles/libft.dir/ft_memdel.c.obj.requires
 
-CMakeFiles/libft.dir/ft_memdel.c.c.obj.provides: CMakeFiles/libft.dir/ft_memdel.c.c.obj.requires
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_memdel.c.c.obj.provides.build
-.PHONY : CMakeFiles/libft.dir/ft_memdel.c.c.obj.provides
+CMakeFiles/libft.dir/ft_memdel.c.obj.provides: CMakeFiles/libft.dir/ft_memdel.c.obj.requires
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_memdel.c.obj.provides.build
+.PHONY : CMakeFiles/libft.dir/ft_memdel.c.obj.provides
 
-CMakeFiles/libft.dir/ft_memdel.c.c.obj.provides.build: CMakeFiles/libft.dir/ft_memdel.c.c.obj
-
-
-CMakeFiles/libft.dir/ft_strnew.c.c.obj: CMakeFiles/libft.dir/flags.make
-CMakeFiles/libft.dir/ft_strnew.c.c.obj: ../ft_strnew.c.c
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/libft.dir/ft_strnew.c.c.obj"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_strnew.c.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_strnew.c.c
-
-CMakeFiles/libft.dir/ft_strnew.c.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_strnew.c.c.i"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_strnew.c.c > CMakeFiles\libft.dir\ft_strnew.c.c.i
-
-CMakeFiles/libft.dir/ft_strnew.c.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_strnew.c.c.s"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_strnew.c.c -o CMakeFiles\libft.dir\ft_strnew.c.c.s
-
-CMakeFiles/libft.dir/ft_strnew.c.c.obj.requires:
-
-.PHONY : CMakeFiles/libft.dir/ft_strnew.c.c.obj.requires
-
-CMakeFiles/libft.dir/ft_strnew.c.c.obj.provides: CMakeFiles/libft.dir/ft_strnew.c.c.obj.requires
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strnew.c.c.obj.provides.build
-.PHONY : CMakeFiles/libft.dir/ft_strnew.c.c.obj.provides
-
-CMakeFiles/libft.dir/ft_strnew.c.c.obj.provides.build: CMakeFiles/libft.dir/ft_strnew.c.c.obj
+CMakeFiles/libft.dir/ft_memdel.c.obj.provides.build: CMakeFiles/libft.dir/ft_memdel.c.obj
 
 
-CMakeFiles/libft.dir/ft_strclr.c.c.obj: CMakeFiles/libft.dir/flags.make
-CMakeFiles/libft.dir/ft_strclr.c.c.obj: ../ft_strclr.c.c
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/libft.dir/ft_strclr.c.c.obj"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_strclr.c.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_strclr.c.c
+CMakeFiles/libft.dir/ft_strnew.c.obj: CMakeFiles/libft.dir/flags.make
+CMakeFiles/libft.dir/ft_strnew.c.obj: ../ft_strnew.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/libft.dir/ft_strnew.c.obj"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_strnew.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_strnew.c
 
-CMakeFiles/libft.dir/ft_strclr.c.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_strclr.c.c.i"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_strclr.c.c > CMakeFiles\libft.dir\ft_strclr.c.c.i
+CMakeFiles/libft.dir/ft_strnew.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_strnew.c.i"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_strnew.c > CMakeFiles\libft.dir\ft_strnew.c.i
 
-CMakeFiles/libft.dir/ft_strclr.c.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_strclr.c.c.s"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_strclr.c.c -o CMakeFiles\libft.dir\ft_strclr.c.c.s
+CMakeFiles/libft.dir/ft_strnew.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_strnew.c.s"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_strnew.c -o CMakeFiles\libft.dir\ft_strnew.c.s
 
-CMakeFiles/libft.dir/ft_strclr.c.c.obj.requires:
+CMakeFiles/libft.dir/ft_strnew.c.obj.requires:
 
-.PHONY : CMakeFiles/libft.dir/ft_strclr.c.c.obj.requires
+.PHONY : CMakeFiles/libft.dir/ft_strnew.c.obj.requires
 
-CMakeFiles/libft.dir/ft_strclr.c.c.obj.provides: CMakeFiles/libft.dir/ft_strclr.c.c.obj.requires
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strclr.c.c.obj.provides.build
-.PHONY : CMakeFiles/libft.dir/ft_strclr.c.c.obj.provides
+CMakeFiles/libft.dir/ft_strnew.c.obj.provides: CMakeFiles/libft.dir/ft_strnew.c.obj.requires
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strnew.c.obj.provides.build
+.PHONY : CMakeFiles/libft.dir/ft_strnew.c.obj.provides
 
-CMakeFiles/libft.dir/ft_strclr.c.c.obj.provides.build: CMakeFiles/libft.dir/ft_strclr.c.c.obj
-
-
-CMakeFiles/libft.dir/ft_striter.c.c.obj: CMakeFiles/libft.dir/flags.make
-CMakeFiles/libft.dir/ft_striter.c.c.obj: ../ft_striter.c.c
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/libft.dir/ft_striter.c.c.obj"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_striter.c.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_striter.c.c
-
-CMakeFiles/libft.dir/ft_striter.c.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_striter.c.c.i"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_striter.c.c > CMakeFiles\libft.dir\ft_striter.c.c.i
-
-CMakeFiles/libft.dir/ft_striter.c.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_striter.c.c.s"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_striter.c.c -o CMakeFiles\libft.dir\ft_striter.c.c.s
-
-CMakeFiles/libft.dir/ft_striter.c.c.obj.requires:
-
-.PHONY : CMakeFiles/libft.dir/ft_striter.c.c.obj.requires
-
-CMakeFiles/libft.dir/ft_striter.c.c.obj.provides: CMakeFiles/libft.dir/ft_striter.c.c.obj.requires
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striter.c.c.obj.provides.build
-.PHONY : CMakeFiles/libft.dir/ft_striter.c.c.obj.provides
-
-CMakeFiles/libft.dir/ft_striter.c.c.obj.provides.build: CMakeFiles/libft.dir/ft_striter.c.c.obj
+CMakeFiles/libft.dir/ft_strnew.c.obj.provides.build: CMakeFiles/libft.dir/ft_strnew.c.obj
 
 
-CMakeFiles/libft.dir/ft_striteri_.c.c.obj: CMakeFiles/libft.dir/flags.make
-CMakeFiles/libft.dir/ft_striteri_.c.c.obj: ../ft_striteri\ .c.c
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/libft.dir/ft_striteri_.c.c.obj"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_striteri_.c.c.obj   -c "C:\Users\Cyrille\IDE\libft\ft_striteri .c.c"
+CMakeFiles/libft.dir/ft_strclr.c.obj: CMakeFiles/libft.dir/flags.make
+CMakeFiles/libft.dir/ft_strclr.c.obj: ../ft_strclr.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/libft.dir/ft_strclr.c.obj"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_strclr.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_strclr.c
 
-CMakeFiles/libft.dir/ft_striteri_.c.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_striteri_.c.c.i"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "C:\Users\Cyrille\IDE\libft\ft_striteri .c.c" > CMakeFiles\libft.dir\ft_striteri_.c.c.i
+CMakeFiles/libft.dir/ft_strclr.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_strclr.c.i"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_strclr.c > CMakeFiles\libft.dir\ft_strclr.c.i
 
-CMakeFiles/libft.dir/ft_striteri_.c.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_striteri_.c.c.s"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "C:\Users\Cyrille\IDE\libft\ft_striteri .c.c" -o CMakeFiles\libft.dir\ft_striteri_.c.c.s
+CMakeFiles/libft.dir/ft_strclr.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_strclr.c.s"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_strclr.c -o CMakeFiles\libft.dir\ft_strclr.c.s
 
-CMakeFiles/libft.dir/ft_striteri_.c.c.obj.requires:
+CMakeFiles/libft.dir/ft_strclr.c.obj.requires:
 
-.PHONY : CMakeFiles/libft.dir/ft_striteri_.c.c.obj.requires
+.PHONY : CMakeFiles/libft.dir/ft_strclr.c.obj.requires
 
-CMakeFiles/libft.dir/ft_striteri_.c.c.obj.provides: CMakeFiles/libft.dir/ft_striteri_.c.c.obj.requires
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striteri_.c.c.obj.provides.build
-.PHONY : CMakeFiles/libft.dir/ft_striteri_.c.c.obj.provides
+CMakeFiles/libft.dir/ft_strclr.c.obj.provides: CMakeFiles/libft.dir/ft_strclr.c.obj.requires
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strclr.c.obj.provides.build
+.PHONY : CMakeFiles/libft.dir/ft_strclr.c.obj.provides
 
-CMakeFiles/libft.dir/ft_striteri_.c.c.obj.provides.build: CMakeFiles/libft.dir/ft_striteri_.c.c.obj
+CMakeFiles/libft.dir/ft_strclr.c.obj.provides.build: CMakeFiles/libft.dir/ft_strclr.c.obj
 
 
-CMakeFiles/libft.dir/ft_strmap.c.c.obj: CMakeFiles/libft.dir/flags.make
-CMakeFiles/libft.dir/ft_strmap.c.c.obj: ../ft_strmap.c.c
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/libft.dir/ft_strmap.c.c.obj"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_strmap.c.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_strmap.c.c
+CMakeFiles/libft.dir/ft_striter.c.obj: CMakeFiles/libft.dir/flags.make
+CMakeFiles/libft.dir/ft_striter.c.obj: ../ft_striter.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/libft.dir/ft_striter.c.obj"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_striter.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_striter.c
 
-CMakeFiles/libft.dir/ft_strmap.c.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_strmap.c.c.i"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_strmap.c.c > CMakeFiles\libft.dir\ft_strmap.c.c.i
+CMakeFiles/libft.dir/ft_striter.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_striter.c.i"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_striter.c > CMakeFiles\libft.dir\ft_striter.c.i
 
-CMakeFiles/libft.dir/ft_strmap.c.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_strmap.c.c.s"
-	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_strmap.c.c -o CMakeFiles\libft.dir\ft_strmap.c.c.s
+CMakeFiles/libft.dir/ft_striter.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_striter.c.s"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_striter.c -o CMakeFiles\libft.dir\ft_striter.c.s
 
-CMakeFiles/libft.dir/ft_strmap.c.c.obj.requires:
+CMakeFiles/libft.dir/ft_striter.c.obj.requires:
 
-.PHONY : CMakeFiles/libft.dir/ft_strmap.c.c.obj.requires
+.PHONY : CMakeFiles/libft.dir/ft_striter.c.obj.requires
 
-CMakeFiles/libft.dir/ft_strmap.c.c.obj.provides: CMakeFiles/libft.dir/ft_strmap.c.c.obj.requires
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strmap.c.c.obj.provides.build
-.PHONY : CMakeFiles/libft.dir/ft_strmap.c.c.obj.provides
+CMakeFiles/libft.dir/ft_striter.c.obj.provides: CMakeFiles/libft.dir/ft_striter.c.obj.requires
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striter.c.obj.provides.build
+.PHONY : CMakeFiles/libft.dir/ft_striter.c.obj.provides
 
-CMakeFiles/libft.dir/ft_strmap.c.c.obj.provides.build: CMakeFiles/libft.dir/ft_strmap.c.c.obj
+CMakeFiles/libft.dir/ft_striter.c.obj.provides.build: CMakeFiles/libft.dir/ft_striter.c.obj
+
+
+CMakeFiles/libft.dir/ft_striteri_.c.obj: CMakeFiles/libft.dir/flags.make
+CMakeFiles/libft.dir/ft_striteri_.c.obj: ../ft_striteri\ .c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/libft.dir/ft_striteri_.c.obj"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_striteri_.c.obj   -c "C:\Users\Cyrille\IDE\libft\ft_striteri .c"
+
+CMakeFiles/libft.dir/ft_striteri_.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_striteri_.c.i"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "C:\Users\Cyrille\IDE\libft\ft_striteri .c" > CMakeFiles\libft.dir\ft_striteri_.c.i
+
+CMakeFiles/libft.dir/ft_striteri_.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_striteri_.c.s"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "C:\Users\Cyrille\IDE\libft\ft_striteri .c" -o CMakeFiles\libft.dir\ft_striteri_.c.s
+
+CMakeFiles/libft.dir/ft_striteri_.c.obj.requires:
+
+.PHONY : CMakeFiles/libft.dir/ft_striteri_.c.obj.requires
+
+CMakeFiles/libft.dir/ft_striteri_.c.obj.provides: CMakeFiles/libft.dir/ft_striteri_.c.obj.requires
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striteri_.c.obj.provides.build
+.PHONY : CMakeFiles/libft.dir/ft_striteri_.c.obj.provides
+
+CMakeFiles/libft.dir/ft_striteri_.c.obj.provides.build: CMakeFiles/libft.dir/ft_striteri_.c.obj
+
+
+CMakeFiles/libft.dir/ft_strmap.c.obj: CMakeFiles/libft.dir/flags.make
+CMakeFiles/libft.dir/ft_strmap.c.obj: ../ft_strmap.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/libft.dir/ft_strmap.c.obj"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_strmap.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_strmap.c
+
+CMakeFiles/libft.dir/ft_strmap.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_strmap.c.i"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_strmap.c > CMakeFiles\libft.dir\ft_strmap.c.i
+
+CMakeFiles/libft.dir/ft_strmap.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_strmap.c.s"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_strmap.c -o CMakeFiles\libft.dir\ft_strmap.c.s
+
+CMakeFiles/libft.dir/ft_strmap.c.obj.requires:
+
+.PHONY : CMakeFiles/libft.dir/ft_strmap.c.obj.requires
+
+CMakeFiles/libft.dir/ft_strmap.c.obj.provides: CMakeFiles/libft.dir/ft_strmap.c.obj.requires
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strmap.c.obj.provides.build
+.PHONY : CMakeFiles/libft.dir/ft_strmap.c.obj.provides
+
+CMakeFiles/libft.dir/ft_strmap.c.obj.provides.build: CMakeFiles/libft.dir/ft_strmap.c.obj
 
 
 CMakeFiles/libft.dir/ft_strlen.c.obj: CMakeFiles/libft.dir/flags.make
@@ -488,15 +488,39 @@ CMakeFiles/libft.dir/ft_strtrim.c.obj.provides: CMakeFiles/libft.dir/ft_strtrim.
 CMakeFiles/libft.dir/ft_strtrim.c.obj.provides.build: CMakeFiles/libft.dir/ft_strtrim.c.obj
 
 
+CMakeFiles/libft.dir/ft_strsplit.c.obj: CMakeFiles/libft.dir/flags.make
+CMakeFiles/libft.dir/ft_strsplit.c.obj: ../ft_strsplit.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/libft.dir/ft_strsplit.c.obj"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles\libft.dir\ft_strsplit.c.obj   -c C:\Users\Cyrille\IDE\libft\ft_strsplit.c
+
+CMakeFiles/libft.dir/ft_strsplit.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/libft.dir/ft_strsplit.c.i"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\Cyrille\IDE\libft\ft_strsplit.c > CMakeFiles\libft.dir\ft_strsplit.c.i
+
+CMakeFiles/libft.dir/ft_strsplit.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/libft.dir/ft_strsplit.c.s"
+	C:\MinGW\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\Cyrille\IDE\libft\ft_strsplit.c -o CMakeFiles\libft.dir\ft_strsplit.c.s
+
+CMakeFiles/libft.dir/ft_strsplit.c.obj.requires:
+
+.PHONY : CMakeFiles/libft.dir/ft_strsplit.c.obj.requires
+
+CMakeFiles/libft.dir/ft_strsplit.c.obj.provides: CMakeFiles/libft.dir/ft_strsplit.c.obj.requires
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strsplit.c.obj.provides.build
+.PHONY : CMakeFiles/libft.dir/ft_strsplit.c.obj.provides
+
+CMakeFiles/libft.dir/ft_strsplit.c.obj.provides.build: CMakeFiles/libft.dir/ft_strsplit.c.obj
+
+
 # Object files for target libft
 libft_OBJECTS = \
 "CMakeFiles/libft.dir/ft_memalloc.c.obj" \
-"CMakeFiles/libft.dir/ft_memdel.c.c.obj" \
-"CMakeFiles/libft.dir/ft_strnew.c.c.obj" \
-"CMakeFiles/libft.dir/ft_strclr.c.c.obj" \
-"CMakeFiles/libft.dir/ft_striter.c.c.obj" \
-"CMakeFiles/libft.dir/ft_striteri_.c.c.obj" \
-"CMakeFiles/libft.dir/ft_strmap.c.c.obj" \
+"CMakeFiles/libft.dir/ft_memdel.c.obj" \
+"CMakeFiles/libft.dir/ft_strnew.c.obj" \
+"CMakeFiles/libft.dir/ft_strclr.c.obj" \
+"CMakeFiles/libft.dir/ft_striter.c.obj" \
+"CMakeFiles/libft.dir/ft_striteri_.c.obj" \
+"CMakeFiles/libft.dir/ft_strmap.c.obj" \
 "CMakeFiles/libft.dir/ft_strlen.c.obj" \
 "CMakeFiles/libft.dir/ft_strmapi.c.obj" \
 "CMakeFiles/libft.dir/ft_strequ.c.obj" \
@@ -507,18 +531,19 @@ libft_OBJECTS = \
 "CMakeFiles/libft.dir/ft_strncpy.c.obj" \
 "CMakeFiles/libft.dir/ft_strcpy.c.obj" \
 "CMakeFiles/libft.dir/ft_strjoin.c.obj" \
-"CMakeFiles/libft.dir/ft_strtrim.c.obj"
+"CMakeFiles/libft.dir/ft_strtrim.c.obj" \
+"CMakeFiles/libft.dir/ft_strsplit.c.obj"
 
 # External object files for target libft
 libft_EXTERNAL_OBJECTS =
 
 liblibft.a: CMakeFiles/libft.dir/ft_memalloc.c.obj
-liblibft.a: CMakeFiles/libft.dir/ft_memdel.c.c.obj
-liblibft.a: CMakeFiles/libft.dir/ft_strnew.c.c.obj
-liblibft.a: CMakeFiles/libft.dir/ft_strclr.c.c.obj
-liblibft.a: CMakeFiles/libft.dir/ft_striter.c.c.obj
-liblibft.a: CMakeFiles/libft.dir/ft_striteri_.c.c.obj
-liblibft.a: CMakeFiles/libft.dir/ft_strmap.c.c.obj
+liblibft.a: CMakeFiles/libft.dir/ft_memdel.c.obj
+liblibft.a: CMakeFiles/libft.dir/ft_strnew.c.obj
+liblibft.a: CMakeFiles/libft.dir/ft_strclr.c.obj
+liblibft.a: CMakeFiles/libft.dir/ft_striter.c.obj
+liblibft.a: CMakeFiles/libft.dir/ft_striteri_.c.obj
+liblibft.a: CMakeFiles/libft.dir/ft_strmap.c.obj
 liblibft.a: CMakeFiles/libft.dir/ft_strlen.c.obj
 liblibft.a: CMakeFiles/libft.dir/ft_strmapi.c.obj
 liblibft.a: CMakeFiles/libft.dir/ft_strequ.c.obj
@@ -530,9 +555,10 @@ liblibft.a: CMakeFiles/libft.dir/ft_strncpy.c.obj
 liblibft.a: CMakeFiles/libft.dir/ft_strcpy.c.obj
 liblibft.a: CMakeFiles/libft.dir/ft_strjoin.c.obj
 liblibft.a: CMakeFiles/libft.dir/ft_strtrim.c.obj
+liblibft.a: CMakeFiles/libft.dir/ft_strsplit.c.obj
 liblibft.a: CMakeFiles/libft.dir/build.make
 liblibft.a: CMakeFiles/libft.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Linking C static library liblibft.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=C:\Users\Cyrille\IDE\libft\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Linking C static library liblibft.a"
 	$(CMAKE_COMMAND) -P CMakeFiles\libft.dir\cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\libft.dir\link.txt --verbose=$(VERBOSE)
 
@@ -542,12 +568,12 @@ CMakeFiles/libft.dir/build: liblibft.a
 .PHONY : CMakeFiles/libft.dir/build
 
 CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_memalloc.c.obj.requires
-CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_memdel.c.c.obj.requires
-CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strnew.c.c.obj.requires
-CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strclr.c.c.obj.requires
-CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_striter.c.c.obj.requires
-CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_striteri_.c.c.obj.requires
-CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strmap.c.c.obj.requires
+CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_memdel.c.obj.requires
+CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strnew.c.obj.requires
+CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strclr.c.obj.requires
+CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_striter.c.obj.requires
+CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_striteri_.c.obj.requires
+CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strmap.c.obj.requires
 CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strlen.c.obj.requires
 CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strmapi.c.obj.requires
 CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strequ.c.obj.requires
@@ -559,6 +585,7 @@ CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strncpy.c.obj.requires
 CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strcpy.c.obj.requires
 CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strjoin.c.obj.requires
 CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strtrim.c.obj.requires
+CMakeFiles/libft.dir/requires: CMakeFiles/libft.dir/ft_strsplit.c.obj.requires
 
 .PHONY : CMakeFiles/libft.dir/requires
 

@@ -149,59 +149,59 @@ ft_memalloc.c.s:
 	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_memalloc.c.s
 .PHONY : ft_memalloc.c.s
 
-ft_memdel.c.obj: ft_memdel.c.c.obj
+ft_memdel.obj: ft_memdel.c.obj
 
+.PHONY : ft_memdel.obj
+
+# target to build an object file
+ft_memdel.c.obj:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_memdel.c.obj
 .PHONY : ft_memdel.c.obj
 
-# target to build an object file
-ft_memdel.c.c.obj:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_memdel.c.c.obj
-.PHONY : ft_memdel.c.c.obj
+ft_memdel.i: ft_memdel.c.i
 
-ft_memdel.c.i: ft_memdel.c.c.i
+.PHONY : ft_memdel.i
 
+# target to preprocess a source file
+ft_memdel.c.i:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_memdel.c.i
 .PHONY : ft_memdel.c.i
 
-# target to preprocess a source file
-ft_memdel.c.c.i:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_memdel.c.c.i
-.PHONY : ft_memdel.c.c.i
+ft_memdel.s: ft_memdel.c.s
 
-ft_memdel.c.s: ft_memdel.c.c.s
+.PHONY : ft_memdel.s
 
+# target to generate assembly for a file
+ft_memdel.c.s:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_memdel.c.s
 .PHONY : ft_memdel.c.s
 
-# target to generate assembly for a file
-ft_memdel.c.c.s:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_memdel.c.c.s
-.PHONY : ft_memdel.c.c.s
+ft_strclr.obj: ft_strclr.c.obj
 
-ft_strclr.c.obj: ft_strclr.c.c.obj
-
-.PHONY : ft_strclr.c.obj
+.PHONY : ft_strclr.obj
 
 # target to build an object file
-ft_strclr.c.c.obj:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strclr.c.c.obj
-.PHONY : ft_strclr.c.c.obj
+ft_strclr.c.obj:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strclr.c.obj
+.PHONY : ft_strclr.c.obj
 
-ft_strclr.c.i: ft_strclr.c.c.i
+ft_strclr.i: ft_strclr.c.i
 
-.PHONY : ft_strclr.c.i
+.PHONY : ft_strclr.i
 
 # target to preprocess a source file
-ft_strclr.c.c.i:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strclr.c.c.i
-.PHONY : ft_strclr.c.c.i
+ft_strclr.c.i:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strclr.c.i
+.PHONY : ft_strclr.c.i
 
-ft_strclr.c.s: ft_strclr.c.c.s
+ft_strclr.s: ft_strclr.c.s
 
-.PHONY : ft_strclr.c.s
+.PHONY : ft_strclr.s
 
 # target to generate assembly for a file
-ft_strclr.c.c.s:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strclr.c.c.s
-.PHONY : ft_strclr.c.c.s
+ft_strclr.c.s:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strclr.c.s
+.PHONY : ft_strclr.c.s
 
 ft_strcmp.obj: ft_strcmp.c.obj
 
@@ -284,59 +284,59 @@ ft_strequ.c.s:
 	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strequ.c.s
 .PHONY : ft_strequ.c.s
 
-ft_striter.c.obj: ft_striter.c.c.obj
+ft_striter.obj: ft_striter.c.obj
 
+.PHONY : ft_striter.obj
+
+# target to build an object file
+ft_striter.c.obj:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striter.c.obj
 .PHONY : ft_striter.c.obj
 
-# target to build an object file
-ft_striter.c.c.obj:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striter.c.c.obj
-.PHONY : ft_striter.c.c.obj
+ft_striter.i: ft_striter.c.i
 
-ft_striter.c.i: ft_striter.c.c.i
+.PHONY : ft_striter.i
 
+# target to preprocess a source file
+ft_striter.c.i:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striter.c.i
 .PHONY : ft_striter.c.i
 
-# target to preprocess a source file
-ft_striter.c.c.i:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striter.c.c.i
-.PHONY : ft_striter.c.c.i
+ft_striter.s: ft_striter.c.s
 
-ft_striter.c.s: ft_striter.c.c.s
+.PHONY : ft_striter.s
 
+# target to generate assembly for a file
+ft_striter.c.s:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striter.c.s
 .PHONY : ft_striter.c.s
 
-# target to generate assembly for a file
-ft_striter.c.c.s:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striter.c.c.s
-.PHONY : ft_striter.c.c.s
+ft_striteri_.obj: ft_striteri_.c.obj
 
-ft_striteri_.c.obj: ft_striteri_.c.c.obj
-
-.PHONY : ft_striteri_.c.obj
+.PHONY : ft_striteri_.obj
 
 # target to build an object file
-ft_striteri_.c.c.obj:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striteri_.c.c.obj
-.PHONY : ft_striteri_.c.c.obj
+ft_striteri_.c.obj:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striteri_.c.obj
+.PHONY : ft_striteri_.c.obj
 
-ft_striteri_.c.i: ft_striteri_.c.c.i
+ft_striteri_.i: ft_striteri_.c.i
 
-.PHONY : ft_striteri_.c.i
+.PHONY : ft_striteri_.i
 
 # target to preprocess a source file
-ft_striteri_.c.c.i:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striteri_.c.c.i
-.PHONY : ft_striteri_.c.c.i
+ft_striteri_.c.i:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striteri_.c.i
+.PHONY : ft_striteri_.c.i
 
-ft_striteri_.c.s: ft_striteri_.c.c.s
+ft_striteri_.s: ft_striteri_.c.s
 
-.PHONY : ft_striteri_.c.s
+.PHONY : ft_striteri_.s
 
 # target to generate assembly for a file
-ft_striteri_.c.c.s:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striteri_.c.c.s
-.PHONY : ft_striteri_.c.c.s
+ft_striteri_.c.s:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_striteri_.c.s
+.PHONY : ft_striteri_.c.s
 
 ft_strjoin.obj: ft_strjoin.c.obj
 
@@ -392,32 +392,32 @@ ft_strlen.c.s:
 	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strlen.c.s
 .PHONY : ft_strlen.c.s
 
-ft_strmap.c.obj: ft_strmap.c.c.obj
+ft_strmap.obj: ft_strmap.c.obj
 
-.PHONY : ft_strmap.c.obj
+.PHONY : ft_strmap.obj
 
 # target to build an object file
-ft_strmap.c.c.obj:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strmap.c.c.obj
-.PHONY : ft_strmap.c.c.obj
+ft_strmap.c.obj:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strmap.c.obj
+.PHONY : ft_strmap.c.obj
 
-ft_strmap.c.i: ft_strmap.c.c.i
+ft_strmap.i: ft_strmap.c.i
 
-.PHONY : ft_strmap.c.i
+.PHONY : ft_strmap.i
 
 # target to preprocess a source file
-ft_strmap.c.c.i:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strmap.c.c.i
-.PHONY : ft_strmap.c.c.i
+ft_strmap.c.i:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strmap.c.i
+.PHONY : ft_strmap.c.i
 
-ft_strmap.c.s: ft_strmap.c.c.s
+ft_strmap.s: ft_strmap.c.s
 
-.PHONY : ft_strmap.c.s
+.PHONY : ft_strmap.s
 
 # target to generate assembly for a file
-ft_strmap.c.c.s:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strmap.c.c.s
-.PHONY : ft_strmap.c.c.s
+ft_strmap.c.s:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strmap.c.s
+.PHONY : ft_strmap.c.s
 
 ft_strmapi.obj: ft_strmapi.c.obj
 
@@ -527,32 +527,59 @@ ft_strnequ.c.s:
 	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strnequ.c.s
 .PHONY : ft_strnequ.c.s
 
-ft_strnew.c.obj: ft_strnew.c.c.obj
+ft_strnew.obj: ft_strnew.c.obj
 
-.PHONY : ft_strnew.c.obj
+.PHONY : ft_strnew.obj
 
 # target to build an object file
-ft_strnew.c.c.obj:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strnew.c.c.obj
-.PHONY : ft_strnew.c.c.obj
+ft_strnew.c.obj:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strnew.c.obj
+.PHONY : ft_strnew.c.obj
 
-ft_strnew.c.i: ft_strnew.c.c.i
+ft_strnew.i: ft_strnew.c.i
 
-.PHONY : ft_strnew.c.i
+.PHONY : ft_strnew.i
 
 # target to preprocess a source file
-ft_strnew.c.c.i:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strnew.c.c.i
-.PHONY : ft_strnew.c.c.i
+ft_strnew.c.i:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strnew.c.i
+.PHONY : ft_strnew.c.i
 
-ft_strnew.c.s: ft_strnew.c.c.s
+ft_strnew.s: ft_strnew.c.s
 
-.PHONY : ft_strnew.c.s
+.PHONY : ft_strnew.s
 
 # target to generate assembly for a file
-ft_strnew.c.c.s:
-	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strnew.c.c.s
-.PHONY : ft_strnew.c.c.s
+ft_strnew.c.s:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strnew.c.s
+.PHONY : ft_strnew.c.s
+
+ft_strsplit.obj: ft_strsplit.c.obj
+
+.PHONY : ft_strsplit.obj
+
+# target to build an object file
+ft_strsplit.c.obj:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strsplit.c.obj
+.PHONY : ft_strsplit.c.obj
+
+ft_strsplit.i: ft_strsplit.c.i
+
+.PHONY : ft_strsplit.i
+
+# target to preprocess a source file
+ft_strsplit.c.i:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strsplit.c.i
+.PHONY : ft_strsplit.c.i
+
+ft_strsplit.s: ft_strsplit.c.s
+
+.PHONY : ft_strsplit.s
+
+# target to generate assembly for a file
+ft_strsplit.c.s:
+	$(MAKE) -f CMakeFiles\libft.dir\build.make CMakeFiles/libft.dir/ft_strsplit.c.s
+.PHONY : ft_strsplit.c.s
 
 ft_strsub.obj: ft_strsub.c.obj
 
@@ -620,12 +647,12 @@ help:
 	@echo ... ft_memalloc.obj
 	@echo ... ft_memalloc.i
 	@echo ... ft_memalloc.s
-	@echo ... ft_memdel.c.obj
-	@echo ... ft_memdel.c.i
-	@echo ... ft_memdel.c.s
-	@echo ... ft_strclr.c.obj
-	@echo ... ft_strclr.c.i
-	@echo ... ft_strclr.c.s
+	@echo ... ft_memdel.obj
+	@echo ... ft_memdel.i
+	@echo ... ft_memdel.s
+	@echo ... ft_strclr.obj
+	@echo ... ft_strclr.i
+	@echo ... ft_strclr.s
 	@echo ... ft_strcmp.obj
 	@echo ... ft_strcmp.i
 	@echo ... ft_strcmp.s
@@ -635,21 +662,21 @@ help:
 	@echo ... ft_strequ.obj
 	@echo ... ft_strequ.i
 	@echo ... ft_strequ.s
-	@echo ... ft_striter.c.obj
-	@echo ... ft_striter.c.i
-	@echo ... ft_striter.c.s
-	@echo ... ft_striteri_.c.obj
-	@echo ... ft_striteri_.c.i
-	@echo ... ft_striteri_.c.s
+	@echo ... ft_striter.obj
+	@echo ... ft_striter.i
+	@echo ... ft_striter.s
+	@echo ... ft_striteri_.obj
+	@echo ... ft_striteri_.i
+	@echo ... ft_striteri_.s
 	@echo ... ft_strjoin.obj
 	@echo ... ft_strjoin.i
 	@echo ... ft_strjoin.s
 	@echo ... ft_strlen.obj
 	@echo ... ft_strlen.i
 	@echo ... ft_strlen.s
-	@echo ... ft_strmap.c.obj
-	@echo ... ft_strmap.c.i
-	@echo ... ft_strmap.c.s
+	@echo ... ft_strmap.obj
+	@echo ... ft_strmap.i
+	@echo ... ft_strmap.s
 	@echo ... ft_strmapi.obj
 	@echo ... ft_strmapi.i
 	@echo ... ft_strmapi.s
@@ -662,9 +689,12 @@ help:
 	@echo ... ft_strnequ.obj
 	@echo ... ft_strnequ.i
 	@echo ... ft_strnequ.s
-	@echo ... ft_strnew.c.obj
-	@echo ... ft_strnew.c.i
-	@echo ... ft_strnew.c.s
+	@echo ... ft_strnew.obj
+	@echo ... ft_strnew.i
+	@echo ... ft_strnew.s
+	@echo ... ft_strsplit.obj
+	@echo ... ft_strsplit.i
+	@echo ... ft_strsplit.s
 	@echo ... ft_strsub.obj
 	@echo ... ft_strsub.i
 	@echo ... ft_strsub.s
