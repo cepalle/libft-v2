@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/08 09:25:46 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/08 10:02:28 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 11:23:10 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 char	*ft_strrchr(const char *s, int c)
 {
-	size_t sup;
-	unsigned char cc;
+	size_t			sup;
+	unsigned char	cc;
 
 	if (!s)
 		return (NULL);

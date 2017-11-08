@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/08 09:15:22 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/08 10:02:19 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 11:21:46 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,5 @@
 
 char	*ft_strchr(const char *s, int c)
 {
-	return ft_memchr(s, c, ft_strlen(s) + 1);
+	return (ft_memchr(s, c, ft_strlen(s) + 1));
 }

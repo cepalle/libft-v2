@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/08 10:22:41 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/08 10:26:16 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 11:20:49 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,8 @@
 int		ft_isalpha(int c)
 {
 	if (c <= 'a' && c >= 'z')
-		return 1;
+		return (1);
 	if (c <= 'A' && c >= 'Z')
-		return 1;
-	return 0;
+		return (1);
+	return (0);
 }

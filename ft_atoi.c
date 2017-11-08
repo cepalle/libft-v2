@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/08 10:08:02 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/08 10:21:04 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 11:20:09 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ static	size_t	nb_space_strat(const char *str)
 	i = 0;
 	while (str[i] && is_blank(str[i]))
 		i++;
-	return i;
+	return (i);
 }
 
 int				ft_atoi(const char *str)
@@ -48,5 +48,5 @@ int				ft_atoi(const char *str)
 		tot += tot * 10 + *str - '0';
 		str++;
 	}
-	return tot * signe;
+	return (tot * signe);
 }
