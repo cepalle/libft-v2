@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/08 08:38:42 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/08 16:38:58 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 17:01:14 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 static size_t	min(size_t a, size_t b)
 {
-	return (a < b ? b : a);
+	return (a < b ? a : b);
 }
 
 size_t			ft_strlcat(char *dst, const char *src, size_t size)
