@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:11:22 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/08 11:02:34 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 19:33:47 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,12 +36,16 @@ static char	*ft_strrev(char *str)
 
 static void	ft_itoa_aux(int n, char *dest)
 {
+	char *sav;
+
+	sav = dest;
 	while (n)
 	{
 		*dest = n % 10 + '0';
 		dest++;
 		n /= 10;
 	}
+	ft_strrev(sav);
 }
 
 char		*ft_itoa(int n)
@@ -50,7 +54,7 @@ char		*ft_itoa(int n)
 	size_t	i;
 
 	i = 0;
-	to_do = ft_strnew(11);
+	to_do = ft_strnew(20);
 	to_do[0] = '0';
 	if (n == -2147483648)
 	{
@@ -63,8 +67,6 @@ char		*ft_itoa(int n)
 		to_do[i++] = '-';
 		n = -n;
 	}
-	ft_itoa_aux(n, to_do);
-	if (to_do[0] == '-')
-		return (ft_strrev(to_do + 1));
-	return (ft_strrev(to_do));
+	ft_itoa_aux(n, to_do + i);
+	return (to_do);
 }
