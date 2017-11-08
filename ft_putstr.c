@@ -6,13 +6,13 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 20:09:12 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/07 20:32:14 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 11:07:30 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	ft_putstr(char const *s, int fd)
+void	ft_putstr(char const *s)
 {
 	ft_putstr_fd(s, 1);
 }

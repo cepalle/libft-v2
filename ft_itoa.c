@@ -6,12 +6,33 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:11:22 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/07 22:07:30 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 11:02:34 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
+
+static char	*ft_strrev(char *str)
+{
+	size_t	sup;
+	size_t	inf;
+	char	tmp;
+
+	inf = 0;
+	if (!str || !*str)
+		return (str);
+	sup = ft_strlen(str) - 1;
+	while (inf < sup)
+	{
+		tmp = str[inf];
+		str[inf] = str[sup];
+		str[sup] = tmp;
+		inf++;
+		sup--;
+	}
+	return (str);
+}
 
 static void	ft_itoa_aux(int n, char *dest)
 {
