@@ -28,3 +28,8 @@ re: fclean all
 
 fclean: clean
 	rm -f $(NAME)
+
+test: all
+	gcc -o bin_test -L. -lft -I . test/main_1.c
+	./bin_test
+
