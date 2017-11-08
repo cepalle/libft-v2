@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/08 10:08:02 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/08 11:20:09 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 18:13:23 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,8 @@ int				ft_atoi(const char *str)
 	}
 	while (ft_isdigit(*str))
 	{
-		tot += tot * 10 + *str - '0';
+		tot *= 10;
+		tot += *str - '0';
 		str++;
 	}
 	return (tot * signe);

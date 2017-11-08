@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 21:26:38 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/08 15:54:21 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 18:13:43 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,5 +21,5 @@ void	*ft_memmove(void *dst, const void *src, size_t len)
 	ft_memcpy(tmp, src, len);
 	ft_memcpy(dst, tmp, len);
 	free(tmp);
-	return dst;
+	return (dst);
 }
