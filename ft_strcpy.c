@@ -6,22 +6,18 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:12:02 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/07 21:59:26 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 09:19:53 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <string.h>
 
 char	*ft_strcpy(char *dest, const char *src)
 {
-	size_t	i;
+	size_t	len_src;
 
-	i = 0;
-	while (src[i])
-	{
-		dest[i] = src[i];
-		i++;
-	}
-	dest[i] = '\0';
+	len_src = ft_strlen(src);
+	ft_memcpy(dest, src, len_src + 1);
 	return (dest);
 }

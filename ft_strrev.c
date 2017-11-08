@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:53:38 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/07 20:40:43 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/08 09:32:32 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,8 @@ char	*ft_strrev(char *str)
 	char	tmp;
 
 	inf = 0;
+	if (!str || !*str)
+		return (str);
 	sup = ft_strlen(str) - 1;
 	while (inf < sup)
 	{
