@@ -14,7 +14,9 @@ SRC= ft_atoi.c ft_bzero.c ft_isalnum.c ft_isalpha.c ft_isascii.c ft_isdigit.c \
 
 OBJ= $(SRC:.c=.o)
 
-all: $(OBJ)
+all:$(NAME)
+
+$(NAME): $(OBJ)
 	ar rc $(NAME) $(OBJ)
 	ranlib $(NAME)
 
