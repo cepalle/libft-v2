@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 20:10:51 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/07 20:18:55 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 14:23:38 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,8 @@
 
 void	ft_putendl_fd(char const *s, int fd)
 {
+	if (!s)
+		return ;
 	ft_putstr_fd(s, fd);
 	ft_putstr_fd("\n", fd);
 }

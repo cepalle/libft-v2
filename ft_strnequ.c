@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:13:06 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/07 19:34:22 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 14:26:46 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,7 @@
 
 int		ft_strnequ(char const *s1, char const *s2, size_t n)
 {
+	if (!s1 || !s2)
+		return (1);
 	return (!ft_strncmp(s1, s2, n));
 }

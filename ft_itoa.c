@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:11:22 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/08 19:33:47 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 14:24:43 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,7 +54,8 @@ char		*ft_itoa(int n)
 	size_t	i;
 
 	i = 0;
-	to_do = ft_strnew(20);
+	if (!(to_do = ft_strnew(20)))
+		return (NULL);
 	to_do[0] = '0';
 	if (n == -2147483648)
 	{

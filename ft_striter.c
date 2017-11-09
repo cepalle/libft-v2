@@ -6,12 +6,14 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:12:21 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/07 19:21:11 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 14:22:31 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 void	ft_striter(char *s, void (*f)(char *))
 {
+	if (!s)
+		return ;
 	while (*s)
 	{
 		f(s);

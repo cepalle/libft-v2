@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:14:54 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/09 14:06:25 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 14:46:14 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,8 +46,10 @@ char			*ft_strtrim(char const *s)
 	size_t	space_end;
 	char	*ss;
 
+	if (!s)
+		return (NULL);
 	ss = (char *)s;
-	len = strlen(s);
+	len = ft_strlen(s);
 	start = nb_space_start(s);
 	space_end = nb_space_end(s);
 	if (start + space_end >= len)

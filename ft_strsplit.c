@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:13:15 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/08 19:19:00 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 14:34:05 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,8 +61,11 @@ char			**ft_strsplit(char const *s, char c)
 	size_t	len_tab;
 	size_t	i;
 
+	if (!s)
+		return (NULL);
 	len_tab = len_tabsplit(s, c);
-	tab = malloc(sizeof(char *) * (len_tab + 1));
+	if (!(tab = malloc(sizeof(char *) * (len_tab + 1))))
+		return (NULL);
 	tab[len_tab] = NULL;
 	i = 0;
 	while (*s)
