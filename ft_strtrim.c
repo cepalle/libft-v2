@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:14:54 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/09 12:33:46 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 14:06:25 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,22 +39,6 @@ static size_t	nb_space_end(char const *str)
 	return (i);
 }
 
-static char		*ft_strncpy_aux(char *dest, const char *src, size_t n)
-{
-	size_t	i;
-
-	i = 0;
-	while (i < n)
-	{
-		dest[i] = src[i];
-		if (!src[i])
-			return (dest);
-		i++;
-	}
-	dest[i] = '\0';
-	return (dest);
-}
-
 char			*ft_strtrim(char const *s)
 {
 	size_t	len;
@@ -67,11 +51,6 @@ char			*ft_strtrim(char const *s)
 	start = nb_space_start(s);
 	space_end = nb_space_end(s);
 	if (start + space_end >= len)
-	{
-		ss[0] = '\0';
-		return ss;
-	}
-	if (!start && !space_end)
-		return (ss);
-	return (ft_strncpy_aux(ss, ss + start, len - start - space_end));
+		return (ft_strnew(0));
+	return (ft_strsub(ss, start, len - start - space_end));
 }

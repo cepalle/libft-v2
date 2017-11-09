@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 21:01:53 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/09 11:35:52 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 13:51:32 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,10 +20,10 @@ void	*ft_memccpy(void *dst, const void *src,
 	unsigned char	*src_it;
 	size_t			i;
 
-	i = 0;
 	cc = (unsigned char)c;
 	dst_it = (unsigned char *)dst;
 	src_it = (unsigned char *)src;
+	i = 0;
 	while (i < n)
 	{
 		dst_it[i] = src_it[i];

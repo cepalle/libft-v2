@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 20:23:06 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/07 20:28:27 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 14:05:30 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,5 @@
 
 void	ft_putnbr_fd(int n, int fd)
 {
-	char *to_print;
 
-	to_print = ft_itoa(n);
-	ft_putstr_fd(to_print, fd);
-	ft_memdel((void **)&to_print);
 }
