@@ -32,6 +32,7 @@ fclean: clean
 	rm -f $(NAME)
 	rm -f ./bin_test_1
 	rm -f ./bin_test_2
+	rm -f ./bin_test_unit
 
 test: all
 	gcc -o bin_test_1 -L. -lft -I . test/main_1.c
@@ -39,3 +40,6 @@ test: all
 	gcc -o bin_test_2 -L. -lft -I . test/main_2.c
 	./bin_test_2
 
+test_unit: all
+	gcc -o bin_test_unit -L. -lft -I . test/main.c
+	./bin_test_unit

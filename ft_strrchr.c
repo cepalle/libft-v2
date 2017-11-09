@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/08 09:25:46 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/09 15:04:59 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 15:48:19 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ char	*ft_strrchr(const char *s, int c)
 	size_t			sup;
 	unsigned char	cc;
 
-	if (!s)
+	if (!s || !*s)
 		return (NULL);
 	cc = (unsigned char)c;
 	sup = ft_strlen(s);
