@@ -6,14 +6,14 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:11:22 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/09 14:24:43 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 15:13:24 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
 
-static char	*ft_strrev(char *str)
+static char		*ft_strrev(char *str)
 {
 	size_t	sup;
 	size_t	inf;
@@ -34,7 +34,7 @@ static char	*ft_strrev(char *str)
 	return (str);
 }
 
-static void	ft_itoa_aux(int n, char *dest)
+static void		ft_itoa_aux(int n, char *dest)
 {
 	char *sav;
 
@@ -48,13 +48,28 @@ static void	ft_itoa_aux(int n, char *dest)
 	ft_strrev(sav);
 }
 
-char		*ft_itoa(int n)
+static size_t	leni(int n)
+{
+	size_t	len;
+
+	len = 0;
+	if (n <= 0)
+		len++;
+	while (n)
+	{
+		len++;
+		n /= 10;
+	}
+	return (len);
+}
+
+char			*ft_itoa(int n)
 {
 	char	*to_do;
 	size_t	i;
 
 	i = 0;
-	if (!(to_do = ft_strnew(20)))
+	if (!(to_do = ft_strnew(leni(n))))
 		return (NULL);
 	to_do[0] = '0';
 	if (n == -2147483648)

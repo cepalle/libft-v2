@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 19:13:20 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/09 14:46:17 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/09 15:07:28 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,5 +22,5 @@ char	*ft_strsub(char const *s, unsigned int start, size_t len)
 		return (NULL);
 	s += start;
 	ft_strncpy(to_do, s, len);
-	return (tp_do);
+	return (to_do);
 }
