@@ -6,14 +6,15 @@
 /*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2017/11/07 21:26:38 by cepalle           #+#    #+#             */
-/*   Updated: 2017/11/09 15:21:58 by cepalle          ###   ########.fr       */
+/*   Updated: 2017/11/14 16:02:57 by cepalle          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
 
-void	*ft_memcpy_aux(void *restrict dst, const void *restrict src, size_t n)
+static void	*ft_memcpy_aux(void *restrict dst, const void *restrict src,
+		size_t n)
 {
 	char	*dst_bis;
 	char	*src_bis;
@@ -28,7 +29,7 @@ void	*ft_memcpy_aux(void *restrict dst, const void *restrict src, size_t n)
 	return (dst);
 }
 
-void	*ft_memmove(void *dst, const void *src, size_t len)
+void		*ft_memmove(void *dst, const void *src, size_t len)
 {
 	if (dst == src)
 		return (dst);
