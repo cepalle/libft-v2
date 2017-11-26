@@ -1,6 +1,9 @@
 NAME= libft.a
+CC= gcc
 CFLAGS= -Wall -Wextra -Werror
-SRC= ft_atoi.c ft_bzero.c ft_isalnum.c ft_isalpha.c ft_isascii.c ft_isdigit.c \
+
+INCLUDEDIR=includes/
+CFILENAME= ft_atoi.c ft_bzero.c ft_isalnum.c ft_isalpha.c ft_isascii.c ft_isdigit.c \
 	 ft_isprint.c ft_itoa.c ft_memalloc.c ft_memccpy.c ft_memchr.c \
 	 ft_memcmp.c ft_memcpy.c ft_memdel.c ft_memmove.c ft_memset.c \
 	 ft_putchar.c ft_putchar_fd.c ft_putendl.c ft_putendl_fd.c ft_putnbr.c \
@@ -12,16 +15,20 @@ SRC= ft_atoi.c ft_bzero.c ft_isalnum.c ft_isalpha.c ft_isascii.c ft_isdigit.c \
 	 ft_strsplit.c ft_strstr.c ft_strsub.c ft_strtrim.c ft_tolower.c \
 	 ft_toupper.c
 
-OBJ= $(SRC:.c=.o)
+SRCDIR=srcs/
+SRC=$(addprefix $(SRCDIR), $(CFILENAME))
+
+OBJDIR=objs/
+OBJ= $(addprefix $(OBJDIR), $(CFILENAME:.c=.o))
 
 all:$(NAME)
 
 $(NAME): $(OBJ)
-	ar rc $(NAME) $(OBJ)
-	ranlib $(NAME)
+	ar rcs $(NAME) $(OBJ)
 
-%.o: %.c
-	gcc -c $^ $(CFLAGS) -o $@
+$(OBJDIR)%.o: $(SRCDIR)%.c
+	mkdir -p $(OBJDIR)
+	$(CC) -c $^ $(CFLAGS) -o $@ -I $(INCLUDEDIR)
 
 clean:
 	rm -f $(OBJ)
@@ -30,16 +37,5 @@ re: fclean all
 
 fclean: clean
 	rm -f $(NAME)
-	rm -f ./bin_test_1
-	rm -f ./bin_test_2
-	rm -f ./bin_test_unit
 
-test: all
-	gcc -o bin_test_1 -L. -lft -I . test/main_1.c
-	./bin_test_1
-	gcc -o bin_test_2 -L. -lft -I . test/main_2.c
-	./bin_test_2
-
-test_unit: all
-	gcc -o bin_test_unit -L. -lft -I . test/main.c
-	./bin_test_unit
+.PHONY:all clean re fclean
