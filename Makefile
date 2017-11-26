@@ -24,18 +24,18 @@ OBJ= $(addprefix $(OBJDIR), $(CFILENAME:.c=.o))
 all:$(NAME)
 
 $(NAME): $(OBJ)
-	ar rcs $(NAME) $(OBJ)
+	@ar rcs $(NAME) $(OBJ)
 
 $(OBJDIR)%.o: $(SRCDIR)%.c
-	mkdir -p $(OBJDIR)
-	$(CC) -c $^ $(CFLAGS) -o $@ -I $(INCLUDEDIR)
+	@mkdir -p $(OBJDIR)
+	@$(CC) -c $^ $(CFLAGS) -o $@ -I $(INCLUDEDIR)
 
 clean:
-	rm -f $(OBJ)
+	@rm -f $(OBJ)
 
 re: fclean all
 
 fclean: clean
-	rm -f $(NAME)
+	@rm -f $(NAME)
 
 .PHONY:all clean re fclean
