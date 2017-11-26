@@ -14,11 +14,10 @@
 # define LIBFT_H
 
 # include <sys/types.h>
+# include <string.h>
 
 # define BUFF_SIZE	1023
 # define STR_SIZE	127
-# define NULL		0
-
 
 void	*ft_memset(void *b, int c, size_t len);
 void	ft_bzero(void *s, size_t n);
