@@ -1,0 +1,93 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   get_next_line.c                                    :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: cepalle <marvin@42.fr>                     +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2017/11/13 21:31:11 by cepalle           #+#    #+#             */
+/*   Updated: 2017/11/14 20:31:21 by cepalle          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+#include <unistd.h>
+#include <stdlib.h>
+
+static char	*str_realloc(char *str, size_t nwsz)
+{
+	char	*tmp;
+
+	tmp = str;
+	if (!(str = ft_strnew(nwsz)))
+	{
+		free(tmp);
+		return (NULL);
+	}
+	ft_memmove(str, tmp, ft_strlen(tmp));
+	free(tmp);
+	return (str);
+}
+
+static char	get_char_line_fd(int fd, char *er)
+{
+	static char		*buff = NULL;
+	static size_t	i = 0;
+
+	if (!buff)
+	{
+		if (!(buff = ft_strnew(BUFF_SIZE)) ||
+			read(fd, buff, BUFF_SIZE) == -1)
+		{
+			*er = 1;
+			return (0);
+		}
+	}
+	if (buff[i])
+		return (buff[i++]);
+	ft_bzero(buff, BUFF_SIZE);
+	if (read(fd, buff, BUFF_SIZE) == -1)
+	{
+		*er = 1;
+		return (0);
+	}
+	i = 0;
+	return (buff[i++]);
+}
+
+static char	feed_str_line_fd(int fd, char **line, char *er, size_t line_size)
+{
+	char	c;
+	size_t	i;
+
+	i = 0;
+	while ((c = get_char_line_fd(fd, er)) && c != '\n')
+	{
+		if (i >= line_size)
+		{
+			if (!(*line = str_realloc(*line, line_size * 2)))
+				return ((*er = 1) - 1);
+			line_size *= 2;
+		}
+		(*line)[i++] = c;
+	}
+	return (!i && !c);
+}
+
+int			get_next_line(const int fd, char **line)
+{
+	char	er;
+	char	eof;
+
+	er = 0;
+	if (fd < 0 || !line)
+		return (-1);
+	if (!(*line = ft_strnew(STR_SIZE)))
+		return (-1);
+	eof = feed_str_line_fd(fd, line, &er, STR_SIZE);
+	if (er)
+		return (-1);
+	if (eof)
+		return (0);
+	return (1);
+}

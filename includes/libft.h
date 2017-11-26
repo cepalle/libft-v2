@@ -13,7 +13,12 @@
 #ifndef LIBFT_H
 # define LIBFT_H
 
-# include <string.h>
+# include <sys/types.h>
+
+# define BUFF_SIZE	1023
+# define STR_SIZE	127
+# define NULL		0
+
 
 void	*ft_memset(void *b, int c, size_t len);
 void	ft_bzero(void *s, size_t n);
@@ -68,5 +73,7 @@ void	ft_putchar_fd(char c, int fd);
 void	ft_putstr_fd(char const *s, int fd);
 void	ft_putendl_fd(char const *s, int fd);
 void	ft_putnbr_fd(int n, int fd);
+
+int		get_next_line(int fd, char **line);
 
 #endif
