@@ -6,12 +6,13 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/05 14:41:30 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2017/12/05 14:41:56 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2017/12/05 18:49:10 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
 
 #include <stdlib.h>
+#include "libft.h"
 
 void	*ft_realloc(void *pt, int sizeold, int new_size)
 {
@@ -21,7 +22,7 @@ void	*ft_realloc(void *pt, int sizeold, int new_size)
 
 	if (sizeold <= new_size)
 		return (pt);
-	to_do = (unsigned char *)malloc(sizeof(char) * new_size);
+	to_do = (unsigned char *)ft_memalloc(sizeof(char) * new_size);
 	c_pt = (unsigned char *)pt;
 	i = 0;
 	while (i < sizeold)
@@ -29,7 +30,6 @@ void	*ft_realloc(void *pt, int sizeold, int new_size)
 		to_do[i] = c_pt[i];
 		i++;
 	}
-	to_do[i] = '\0';
 	free(pt);
 	return (to_do);
 }
