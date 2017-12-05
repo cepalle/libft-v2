@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/04 10:37:50 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2017/12/05 14:14:54 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2017/12/05 15:20:16 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -50,6 +50,8 @@ int		ft_isascii(int c);
 int		ft_isprint(int c);
 int		ft_toupper(int c);
 int		ft_tolower(int c);
+int		ft_isblank(char c);
+void	*ft_realloc(void *pt, int so, int sn);
 
 void	*ft_memalloc(size_t size);
 void	ft_memdel(void **ap);
