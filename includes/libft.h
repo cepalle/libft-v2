@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/04 10:37:50 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2017/12/04 10:37:51 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2017/12/05 14:14:54 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -16,6 +16,8 @@
 
 # include <sys/types.h>
 # include <string.h>
+# include <stdarg.h>
+# include <inttypes.h>
 
 # define BUFF_SIZE	1023
 # define STR_SIZE	127
@@ -75,5 +77,72 @@ void	ft_putendl_fd(char const *s, int fd);
 void	ft_putnbr_fd(int n, int fd);
 
 int		get_next_line(int fd, char **line);
+
+struct		s_format
+{
+	char	flag_hash;
+	char	flag_0;
+	char	flag_minus;
+	char	flag_plus;
+	char	flag_space;
+	int		width;
+	int		precision;
+	char	lenght;
+	char	type;
+};
+
+typedef struct s_format	t_format;
+
+int			ft_printf(const char *format, ...);
+
+int			pf_format_atoi(const char *format, int *i);
+t_format	pf_get_format(const char *format, int *i);
+void		pf_get_format_flags(const char *format, int *i, t_format *fm);
+char		pf_get_format_type(const char *format, int *i, t_format *fm);
+void		pf_handler_format(t_format *fm);
+char		*pf_arg_to_str(t_format *fm, va_list *ap);
+
+char		*pf_arg_oux_to_str(t_format *fm, va_list *ap);
+char		*pf_arg_di_to_str(t_format *fm, va_list *ap);
+char		*pf_arg_p_to_str(t_format *fm, va_list *ap);
+char		*pf_arg_s_to_str(t_format *fm, va_list *ap);
+char		*pf_arg_c_to_str(t_format *fm, va_list *ap);
+char		*pf_not_arg_to_str(t_format *fm, va_list *ap);
+int			pf_print_arg_oux(t_format *fm, char *str_arg);
+int			pf_print_arg_i(t_format *fm, char *str_arg);
+int			pf_print_arg_p(t_format *fm, char *str_arg);
+int			pf_print_arg_s(t_format *fm, char *str_arg);
+int			pf_print_arg_c(t_format *fm, char *str_arg);
+int			pf_print_not_arg(t_format *fm, char *str_arg);
+int			pf_print_not_type(t_format *fm, char *str_arg);
+char		*pf_arg_not_type_to_str(t_format *fm, va_list *ap);
+
+int			pf_padding_width(t_format *fm, char *str_arg);
+int			pf_print_flags(t_format *fm, char *str_arg);
+int			pf_padding_precision(t_format *fm, char *str_arg);
+
+char		*pf_itoa(signed long long n, t_format *fm);
+char		*pf_utoa(unsigned long long int n, t_format *fm);
+char		pf_choose_ou_char(unsigned c);
+char		pf_choose_x_char(unsigned c);
+char		pf_choose_xx_char(unsigned c);
+
+char		*pf_strnew(size_t size);
+void		*pf_memalloc(size_t size);
+char		*pf_strdup(const char *s1);
+void		*pf_memcpy(void *dst, const void *src, size_t n);
+char		*pf_strcpy(char *dest, const char *src);
+size_t		pf_strlen(const char *str);
+void		pf_putchar(char c);
+int			pf_putstr(char const *s);
+int			pf_put_n_char(char c, int nb);
+int			pf_put_wc(wchar_t cc);
+char		pf_is_num(char c);
+int			pf_size_wc(wchar_t wc);
+int			pf_wstrlen(wchar_t *wstr);
+char		*pf_strrev(char *str);
+char		is_flags(char c);
+char		is_num(char c);
+char		is_lenght(char c);
 
 #endif
