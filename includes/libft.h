@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/04 10:37:50 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2017/12/05 15:52:07 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2017/12/06 10:59:30 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -147,5 +147,18 @@ char		*pf_strrev(char *str);
 char		is_flags(char c);
 char		is_num(char c);
 char		is_lenght(char c);
+
+struct		s_queu
+{
+	int		*queu;
+	int		nb_el;
+	int		size;
+};
+
+typedef struct s_queu t_queu;
+
+void	ft_queu_add(t_queu *q, int n);
+int		ft_queu_pop(t_queu *q);
+void	ft_queu_init(t_queu *q);
 
 #endif
