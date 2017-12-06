@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/04 10:37:50 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2017/12/06 10:59:30 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2017/12/06 16:36:34 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -160,5 +160,6 @@ typedef struct s_queu t_queu;
 void	ft_queu_add(t_queu *q, int n);
 int		ft_queu_pop(t_queu *q);
 void	ft_queu_init(t_queu *q);
+char	ft_queu_is_in(t_queu *g, int n);
 
 #endif

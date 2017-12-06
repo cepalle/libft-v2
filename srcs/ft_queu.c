@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/06 10:34:09 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2017/12/06 10:59:28 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2017/12/06 16:36:46 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -40,6 +40,20 @@ int		ft_queu_pop(t_queu *q)
 	q->nb_el--;
 	ft_memmove(q->queu, q->queu + 1, q->nb_el * sizeof(int));
 	return (res);
+}
+
+char	ft_queu_is_in(t_queu *g, int n)
+{
+	int i;
+
+	i = 0;
+	while (i < g->nb_el)
+	{
+		if (g->queu[i] == n)
+			return (1);
+		i++;
+	}
+	return (0);
 }
 
 void	ft_queu_init(t_queu *q)
