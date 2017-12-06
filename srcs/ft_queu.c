@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/06 10:34:09 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2017/12/06 16:36:46 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2017/12/06 18:32:00 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -20,7 +20,8 @@ void	ft_queu_add(t_queu *q, int n)
 		ft_queu_init(q);
 	if (q->nb_el == q->size)
 	{
-		q->queu = (int *)ft_realloc(q->queu, q->size, q->size * 2);
+		q->queu = (int *)ft_realloc(q->queu, q->size * sizeof(int),
+				q->size * 2 * sizeof(int));
 		q->size *= 2;
 	}
 	q->queu[q->nb_el] = n;
@@ -58,7 +59,7 @@ char	ft_queu_is_in(t_queu *g, int n)
 
 void	ft_queu_init(t_queu *q)
 {
-	q->size = 4;
+	q->size = 64;
 	q->nb_el = 0;
 	q->queu = (int *)ft_memalloc(sizeof(int) * q->size);
 }
