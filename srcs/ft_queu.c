@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/06 10:34:09 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2017/12/06 18:32:00 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2017/12/07 11:00:16 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -35,7 +35,7 @@ int		ft_queu_pop(t_queu *q)
 	if (q->nb_el == 0)
 	{
 		ft_printf("the queu is empty\n");
-		return ((int)(1 << 31));
+		return (INT_MIN);
 	}
 	res = q->queu[0];
 	q->nb_el--;
