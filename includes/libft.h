@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/04 10:37:50 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2017/12/07 10:59:31 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2017/12/07 11:21:32 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -20,8 +20,9 @@
 # include <inttypes.h>
 # include <limits.h>
 
-# define BUFF_SIZE	1023
-# define STR_SIZE	127
+# define BUFF_SIZE		1023
+# define STR_SIZE		127
+# define QUEU_INIT_SIZE	2
 
 void	*ft_memset(void *b, int c, size_t len);
 void	ft_bzero(void *s, size_t n);
