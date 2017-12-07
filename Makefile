@@ -6,7 +6,7 @@
 #    By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+      #
 #                                                  #+#   #+    #+    #+#       #
 #    Created: 2017/12/04 10:38:00 by cepalle      #+#   ##    ##    #+#        #
-#    Updated: 2017/12/06 10:35:03 by cepalle     ###    #+. /#+    ###.fr      #
+#    Updated: 2017/12/07 10:31:33 by cepalle     ###    #+. /#+    ###.fr      #
 #                                                          /                   #
 #                                                         /                    #
 # **************************************************************************** #
@@ -112,7 +112,9 @@ CFILENAME= ft_atoi.c \
 	ft_realloc.c \
 	ft_isblank.c \
 	ft_strndup.c \
-	ft_queu.c
+	ft_queu.c \
+	ft_free_tabchar.c \
+	ft_lentabchar.c
 
 SRCDIR=srcs/
 SRC=$(addprefix $(SRCDIR), $(CFILENAME))
