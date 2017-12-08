@@ -19,6 +19,7 @@
 # include <stdarg.h>
 # include <inttypes.h>
 # include <limits.h>
+# include <wchar.h>
 
 # define BUFF_SIZE		1023
 # define STR_SIZE		127
