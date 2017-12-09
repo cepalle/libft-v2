@@ -114,7 +114,8 @@ CFILENAME= ft_atoi.c \
 	ft_strndup.c \
 	ft_queu.c \
 	ft_free_tabchar.c \
-	ft_lentabchar.c
+	ft_lentabchar.c \
+	ft_free_print_exit.c
 
 SRCDIR=srcs/
 SRC=$(addprefix $(SRCDIR), $(CFILENAME))
