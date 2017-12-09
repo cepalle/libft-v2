@@ -20,4 +20,6 @@ void	ft_free_tabchar(char **tab)
 		free(*tab);
 		tab++;
 	}
+	if (tab)
+		free(tab);
 }
