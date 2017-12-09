@@ -46,6 +46,7 @@ char	*ft_strnstr(const char *haystack, const char *needle, size_t len);
 int		ft_strcmp(const char *s1, const char *s2);
 int		ft_strncmp(const char *s1, const char *s2, size_t n);
 int		ft_atoi(const char *str);
+int		ft_atoi_only(const char *str, int *er);
 int		ft_isalpha(int c);
 int		ft_isdigit(int c);
 int		ft_isalnum(int c);
@@ -58,6 +59,7 @@ void	*ft_realloc(void *pt, int so, int sn);
 char	*ft_strndup(char *str, int n);
 void	ft_free_tabchar(char **tab);
 int		ft_lentabchar(char **tab);
+void	ft_free_print_exit(void *pt, char *str, int n);
 
 void	*ft_memalloc(size_t size);
 void	ft_memdel(void **ap);
