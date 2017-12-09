@@ -15,10 +15,13 @@
 
 void	ft_free_tabchar(char **tab)
 {
-	while (tab && *tab)
+	int i;
+
+	i = 0;
+	while (tab && tab[i])
 	{
-		free(*tab);
-		tab++;
+		free(tab[i]);
+		i++;
 	}
 	if (tab)
 		free(tab);
