@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/04 10:44:40 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2018/01/15 11:23:10 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2018/01/15 18:05:26 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -32,17 +32,13 @@ static char	*str_realloc(char *str, size_t nwsz)
 
 static char	get_char_line_fd(int fd, char *er)
 {
-	static char		*buff = NULL;
+	static char		buff[BUFF_SIZE + 1] = { 0 };
 	static size_t	i = 0;
 
-	if (!buff)
+	if (read(fd, buff, BUFF_SIZE) == -1)
 	{
-		if (!(buff = ft_strnew(BUFF_SIZE)) ||
-			read(fd, buff, BUFF_SIZE) == -1)
-		{
-			*er = 1;
-			return (0);
-		}
+		*er = 1;
+		return (0);
 	}
 	if (buff[i])
 		return (buff[i++]);
