@@ -6,7 +6,7 @@
 /*   By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+     */
 /*                                                 #+#   #+    #+    #+#      */
 /*   Created: 2017/12/04 10:44:40 by cepalle      #+#   ##    ##    #+#       */
-/*   Updated: 2017/12/04 10:44:45 by cepalle     ###    #+. /#+    ###.fr     */
+/*   Updated: 2018/01/15 11:20:53 by cepalle     ###    #+. /#+    ###.fr     */
 /*                                                         /                  */
 /*                                                        /                   */
 /* ************************************************************************** */
@@ -89,6 +89,10 @@ int			get_next_line(const int fd, char **line)
 	if (er)
 		return (-1);
 	if (eof)
+	{
+		free(*line);
+		*line = NULL;
 		return (0);
+	}
 	return (1);
 }
