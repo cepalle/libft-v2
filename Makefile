@@ -6,7 +6,7 @@
 #    By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+      #
 #                                                  #+#   #+    #+    #+#       #
 #    Created: 2017/12/04 10:38:00 by cepalle      #+#   ##    ##    #+#        #
-#    Updated: 2017/12/07 10:31:33 by cepalle     ###    #+. /#+    ###.fr      #
+#    Updated: 2018/01/18 08:49:39 by cepalle     ###    #+. /#+    ###.fr      #
 #                                                          /                   #
 #                                                         /                    #
 # **************************************************************************** #
@@ -131,7 +131,7 @@ $(NAME): $(OBJ)
 
 $(OBJDIR)%.o: $(SRCDIR)%.c
 	@mkdir -p $(OBJDIR)
-	$(CC) -c $^ $(CFLAGS) -o $@ -I $(INCLUDEDIR)
+	@$(CC) -c $^ $(CFLAGS) -o $@ -I $(INCLUDEDIR)
 
 clean:
 	rm -f $(OBJ)
