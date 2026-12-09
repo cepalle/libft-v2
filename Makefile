@@ -1,144 +1,107 @@
 # **************************************************************************** #
-#                                                           LE - /             #
-#                                                               /              #
-#    Makefile                                         .::    .:/ .      .::    #
-#                                                  +:+:+   +:    +:  +:+:+     #
-#    By: cepalle <marvin@le-101.fr>                 +:+   +:    +:    +:+      #
-#                                                  #+#   #+    #+    #+#       #
-#    Created: 2017/12/04 10:38:00 by cepalle      #+#   ##    ##    #+#        #
-#    Updated: 2018/01/18 08:49:39 by cepalle     ###    #+. /#+    ###.fr      #
-#                                                          /                   #
-#                                                         /                    #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    Makefile                                           :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: cepalle <cepalle@student.42lyon.fr>        +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2026/12/09 22:35:00 by cepalle           #+#    #+#              #
+#    Updated: 2026/12/09 22:35:00 by cepalle          ###   ########.fr        #
+#                                                                              #
 # **************************************************************************** #
 
-NAME= libft.a
-CC= gcc
-CFLAGS= -Wall -Wextra -Werror
+NAME		= libft.a
+CC			?= cc
+AR			= ar rcs
+CFLAGS		?= -Wall -Wextra -Werror
+DEPFLAGS	= -MMD -MP
 
-INCLUDEDIR=includes/
-CFILENAME= ft_atoi.c \
-	ft_bzero.c \
-	ft_isalnum.c \
-	ft_isalpha.c \
-	ft_isascii.c \
-	ft_isdigit.c \
-	ft_isprint.c \
-	ft_itoa.c \
-	ft_memalloc.c \
-	ft_memccpy.c \
-	ft_memchr.c \
-	ft_memcmp.c \
-	ft_memcpy.c \
-	ft_memdel.c \
-	ft_memmove.c \
-	ft_memset.c \
-	ft_printf.c \
-	ft_putchar.c \
-	ft_putchar_fd.c \
-	ft_putendl.c \
-	ft_putendl_fd.c \
-	ft_putnbr.c \
-	ft_putnbr_fd.c \
-	ft_putstr.c \
-	ft_putstr_fd.c \
-	ft_strcat.c \
-	ft_strchr.c \
-	ft_strclr.c \
-	ft_strcmp.c \
-	ft_strcpy.c \
-	ft_strdel.c \
-	ft_strdup.c \
-	ft_strequ.c \
-	ft_striter.c \
-	ft_striteri.c \
-	ft_strjoin.c \
-	ft_strlcat.c \
-	ft_strlen.c \
-	ft_strmap.c \
-	ft_strmapi.c \
-	ft_strncat.c \
-	ft_strncmp.c \
-	ft_strncpy.c \
-	ft_strnequ.c \
-	ft_strnew.c \
-	ft_strnstr.c \
-	ft_strrchr.c \
-	ft_strsplit.c \
-	ft_strstr.c \
-	ft_strsub.c \
-	ft_strtrim.c \
-	ft_tolower.c \
-	ft_toupper.c \
-	get_next_line.c \
-	pf_arg_c_to_str.c \
-	pf_arg_di_to_str.c \
-	pf_arg_not_type_to_str.c \
-	pf_arg_oux_to_str.c \
-	pf_arg_p_to_str.c \
-	pf_arg_s_to_str.c \
-	pf_arg_to_str.c \
-	pf_choose_char.c \
-	pf_format_atoi.c \
-	pf_get_format.c \
-	pf_get_format_flags.c \
-	pf_get_format_type.c \
-	pf_handler_format.c \
-	pf_is_format.c \
-	pf_is_num.c \
-	pf_itoa.c \
-	pf_memalloc.c \
-	pf_memcpy.c \
-	pf_not_arg_to_str.c \
-	pf_padding_precision.c \
-	pf_padding_width.c \
-	pf_print_arg_c.c \
-	pf_print_arg_i.c \
-	pf_print_arg_oux.c \
-	pf_print_arg_p.c \
-	pf_print_arg_s.c \
-	pf_print_flags.c \
-	pf_print_not_arg.c \
-	pf_print_not_type.c \
-	pf_put_n_char.c \
-	pf_put_wc.c \
-	pf_putchar.c \
-	pf_putstr.c \
-	pf_strcpy.c \
-	pf_strdup.c \
-	pf_strlen.c \
-	pf_strnew.c \
-	pf_strrev.c \
-	pf_wstrlen.c \
-	ft_realloc.c \
-	ft_isblank.c \
-	ft_strndup.c \
-	ft_queu.c \
-	ft_free_tabchar.c \
-	ft_lentabchar.c \
-	ft_free_print_exit.c \
-	ft_atoi_only.c
+INCDIR		= includes
+SRCDIR		= srcs
+OBJDIR		= objs
+TESTDIR		= tests
+TESTBIN		= $(TESTDIR)/test_libft
 
-SRCDIR=srcs/
-SRC=$(addprefix $(SRCDIR), $(CFILENAME))
+CTYPE_SRCS	= $(addprefix ctype/, \
+				ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c \
+				ft_isprint.c ft_isblank.c ft_isspace.c ft_toupper.c \
+				ft_tolower.c)
 
-OBJDIR=objs/
-OBJ= $(addprefix $(OBJDIR), $(CFILENAME:.c=.o))
+MEM_SRCS	= $(addprefix memory/, \
+				ft_memset.c ft_bzero.c ft_memcpy.c ft_memccpy.c \
+				ft_memmove.c ft_memchr.c ft_memcmp.c ft_calloc.c \
+				ft_memalloc.c ft_memdel.c ft_realloc.c)
 
-all:$(NAME)
+STR_SRCS	= $(addprefix string/, \
+				ft_strlen.c ft_strnlen.c ft_strdup.c ft_strndup.c \
+				ft_strlcpy.c ft_strlcat.c ft_strchr.c ft_strrchr.c \
+				ft_strnstr.c ft_strcmp.c ft_strncmp.c ft_strequ.c \
+				ft_strnequ.c ft_strnew.c ft_strdel.c ft_strclr.c \
+				ft_striter.c ft_striteri.c ft_strmap.c ft_strmapi.c \
+				ft_substr.c ft_strjoin.c ft_strtrim.c ft_split.c \
+				ft_itoa.c ft_atoi.c ft_atoi_safe.c ft_free_tabchar.c \
+				ft_lentabchar.c)
 
-$(NAME): $(OBJ)
-	ar rcs $(NAME) $(OBJ)
+IO_SRCS		= $(addprefix io/, \
+				ft_putchar_fd.c ft_putstr_fd.c ft_putendl_fd.c \
+				ft_putnbr_fd.c ft_putchar.c ft_putstr.c ft_putendl.c \
+				ft_putnbr.c ft_free_print_exit.c)
 
-$(OBJDIR)%.o: $(SRCDIR)%.c
-	@mkdir -p $(OBJDIR)
-	@$(CC) -c $^ $(CFLAGS) -o $@ -I $(INCLUDEDIR)
+LIST_SRCS	= $(addprefix list/, \
+				ft_lstnew.c ft_lstadd_front.c ft_lstsize.c ft_lstlast.c \
+				ft_lstadd_back.c ft_lstdelone.c ft_lstclear.c \
+				ft_lstiter.c ft_lstmap.c)
+
+QUEUE_SRCS	= $(addprefix queue/, \
+				ft_queue_core.c ft_queue_ops.c)
+
+GNL_SRCS	= $(addprefix gnl/, \
+				get_next_line.c get_next_line_utils.c)
+
+PRINTF_SRCS	= $(addprefix printf/, \
+				ft_printf.c pf_buffer.c pf_parse.c pf_dispatch.c \
+				pf_num_utils.c pf_format_int.c pf_format_uint.c \
+				pf_format_ptr.c pf_format_char.c pf_format_str.c \
+				pf_utf8.c)
+
+SRCS_REL	= $(CTYPE_SRCS) $(MEM_SRCS) $(STR_SRCS) $(IO_SRCS) \
+				$(LIST_SRCS) $(QUEUE_SRCS) $(GNL_SRCS) $(PRINTF_SRCS)
+SRCS		= $(addprefix $(SRCDIR)/, $(SRCS_REL))
+OBJS		= $(addprefix $(OBJDIR)/, $(SRCS_REL:.c=.o))
+DEPS		= $(OBJS:.o=.d)
+
+TEST_SRCS	= $(addprefix $(TESTDIR)/, \
+				test_main.c test_ctype.c test_memory.c test_string.c \
+				test_io.c test_list.c test_queue.c test_gnl.c test_printf.c)
+
+all: $(NAME)
+
+$(NAME): $(OBJS)
+	$(AR) $(NAME) $(OBJS)
+
+$(OBJDIR)/%.o: $(SRCDIR)/%.c
+	@mkdir -p $(dir $@)
+	$(CC) $(CFLAGS) $(DEPFLAGS) -I$(INCDIR) -c $< -o $@
 
 clean:
-	rm -f $(OBJ)
-
-re: fclean all
+	rm -rf $(OBJDIR) $(TESTBIN)
 
 fclean: clean
 	rm -f $(NAME)
 
-.PHONY:all clean re fclean
+re: fclean all
+
+test: $(NAME)
+	$(CC) $(CFLAGS) -I$(INCDIR) $(TEST_SRCS) $(NAME) -o $(TESTBIN)
+	./$(TESTBIN)
+
+asan:
+	$(MAKE) fclean
+	$(MAKE) CFLAGS="-Wall -Wextra -Werror -g3 -fsanitize=address,undefined" test
+
+norm:
+	norminette $(INCDIR) $(SRCDIR)
+
+-include $(DEPS)
+
+.PHONY: all clean fclean re test asan norm

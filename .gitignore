@@ -1,0 +1,6 @@
+objs/
+*.o
+*.d
+libft.a
+tests/test_libft
+.DS_Store
